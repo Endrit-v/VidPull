@@ -1,0 +1,19 @@
+VidPull — Free use license
+Copyright 2026 VidPull. All rights reserved.
+
+You may download, install and use VidPull free of charge. You may make
+backup copies for your own use. Please share the official download link.
+
+Except where permitted by applicable law, you may not redistribute,
+resell, modify or sublicense VidPull without prior written permission.
+This license grants no rights to use the VidPull name or logo to promote
+other software.
+
+This license applies only to original VidPull material. Third-party
+components remain subject to their own licenses. See the accompanying
+license files and the notices included with those components.
+
+Use VidPull only for content you are authorized to download. You are
+responsible for complying with applicable law and service terms.
+To the extent permitted by law, VidPull is provided without warranties.
+Nothing in this license limits rights that cannot be waived by law.
