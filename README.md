@@ -18,12 +18,18 @@ Hover over a video to preview it. Pin files, change folder colors and icons, or 
 
 ![Library folders in grid view](screenshots/library.png)
 
-### A few other things you can do
+### Player and clips
 
-- **Clip and copy.** Mark a section in the player, trim it down to the frame, then copy it as a GIF or a video that fits a file size limit.
-- **Watch on TV.** Cast a local file to a Google Cast or DLNA device on your network. On your PC, use the mini player or turn on Even volume to smooth out loudness changes between videos.
+- **SponsorBlock.** Cut sponsored segments out of YouTube downloads or mark them as chapters. The player can skip marked segments automatically, and you can still rewind to watch them.
+- **Clip and copy.** Mark a section with A and B, trim it down to the frame, then copy it as a GIF or a video that fits a file size limit.
+- **Playback.** Save a frame, switch to the mini player or turn on Even volume to smooth out loudness changes between videos. You can also cast local files to Google Cast and DLNA devices.
+
+### Downloads
+
 - **Save audio for the car.** The 192 kbps MP3 preset includes cover art when available. YouTube audio goes into one folder, regardless of the artist.
 - **Keep up with Instagram.** Choose stories, posts, reels or highlights for each account. VidPull skips items it already saved.
+- **Send to VidPull.** Install the included browser extension to send a page, link or video straight to VidPull from the right-click menu.
+- **Cookie pop-ups.** By default, VidPull tries to decline optional cookies when it looks for a video on a page or opens a login window. This leaves your regular browser settings alone.
 
 <details>
 <summary>Site logins and cookies</summary>
@@ -40,10 +46,10 @@ VidPull stores cookies from its login window on your PC. You can clear them ther
 Click **Show everything** to see the full set of tools.
 
 - Search YouTube, SoundCloud, Bilibili or Niconico inside VidPull.
-- Pick individual playlist entries, save subtitles and chapters, or cut sponsored sections from YouTube videos with SponsorBlock.
+- Pick individual playlist entries, save subtitles and chapters, or download just the audio or thumbnail.
 - Set different presets by site, preview filenames and choose the hours when downloads can run.
 - Pause, reorder or retry queued downloads. Set VidPull to quit or shut down the PC when the queue finishes.
-- Send a link from the browser extension, or copy a link and press **Ctrl+Alt+D** to download it or **Ctrl+Alt+A** for audio.
+- Copy a link and press **Ctrl+Alt+D** to download it or **Ctrl+Alt+A** for audio.
 - Import YouTube subscriptions from Google Takeout or podcasts from an OPML file.
 - Find duplicates, convert existing files and back up your settings and library index.
 
