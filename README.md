@@ -1,10 +1,16 @@
 # VidPull
 
-Download videos, photos and audio on Windows. Paste a link or queue a batch, then browse your files in the built-in library.
+VidPull is a free yt-dlp GUI for Windows. Download videos, audio and photos from YouTube, Instagram, Reddit and other supported sites, then browse them in one library.
 
 **[Download for Windows (64-bit)](https://github.com/Endrit-v/VidPull/releases/latest/download/VidPull-Setup.exe)** · [Portable version](https://github.com/Endrit-v/VidPull/releases/latest/download/VidPull-Portable.exe)
 
-![VidPull downloading a video](screenshots/download.png)
+### How to download a YouTube video on Windows
+
+1. Copy the link to a video you have permission to save.
+2. Open VidPull and click **Paste**. For several links, use **Batch**.
+3. Choose **Best quality (MP4)** or an MP3 preset for audio only, then click **Download**.
+
+![VidPull showing the MP4 preset and download progress](screenshots/download.png)
 
 ### Following
 
