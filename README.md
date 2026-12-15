@@ -1,12 +1,12 @@
 # VidPull
 
-VidPull is a free yt-dlp GUI for Windows. Download videos, audio and photos from YouTube, Instagram, Reddit and other supported sites, then browse them in one library.
+[VidPull](https://endrit-v.github.io/VidPull/) is a free yt-dlp GUI for Windows by Endrit-v. Download videos, audio and photos from YouTube, Instagram, Reddit and other supported sites, then browse them in one library.
 
 **[Download for Windows (64-bit)](https://github.com/Endrit-v/VidPull/releases/latest/download/VidPull-Setup.exe)** · [Portable version](https://github.com/Endrit-v/VidPull/releases/latest/download/VidPull-Portable.exe)
 
 ![30-second VidPull demo showing a download, clip trimming, the Library and Following](screenshots/vidpull-demo.webp)
 
-[Download the demo in 1080p (MP4, 7 MB)](https://github.com/Endrit-v/VidPull/releases/download/v1.0.0/VidPull-Demo.mp4)
+[Watch the 30-second demo](https://endrit-v.github.io/VidPull/demo.html) · [Download the demo in 1080p (MP4, 7 MB)](https://endrit-v.github.io/VidPull/assets/demo.mp4)
 
 ### How to download a YouTube video on Windows
 
@@ -16,13 +16,13 @@ VidPull is a free yt-dlp GUI for Windows. Download videos, audio and photos from
 
 ![VidPull showing the MP4 preset and download progress](screenshots/download.png)
 
-### Following
+### [Following](https://endrit-v.github.io/VidPull/automatic-channel-downloads.html)
 
 Follow a channel, playlist or podcast without downloading its entire back catalog. VidPull can save new uploads automatically, list them in **New uploads** for you to pick from, or do both.
 
 You can give each channel its own preset and schedule. For example, save a podcast as MP3 and keep just the latest five episodes. Favorites stay on disk.
 
-### Library
+### [Library](https://endrit-v.github.io/VidPull/organize-downloaded-videos-windows.html)
 
 Hover over a video to preview it. Pin files, change folder colors and icons, or drag a photo straight into an editor. You can also import files you already have.
 
