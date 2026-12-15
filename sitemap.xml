@@ -1,7 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://endrit-v.github.io/VidPull/</loc></url>
-<url><loc>https://endrit-v.github.io/VidPull/demo.html</loc></url>
-<url><loc>https://endrit-v.github.io/VidPull/download-youtube-videos-windows.html</loc></url>
-<url><loc>https://endrit-v.github.io/VidPull/youtube-to-mp3-windows.html</loc></url>
-<url><loc>https://endrit-v.github.io/VidPull/automatic-channel-downloads.html</loc></url>
-<url><loc>https://endrit-v.github.io/VidPull/trim-video-make-gif-windows.html</loc></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+<url><loc>https://endrit-v.github.io/VidPull/</loc><image:image><image:loc>https://endrit-v.github.io/VidPull/assets/cards.webp</image:loc></image:image><image:image><image:loc>https://endrit-v.github.io/VidPull/assets/dl42.webp</image:loc></image:image><image:image><image:loc>https://endrit-v.github.io/VidPull/assets/feed.webp</image:loc></image:image><image:image><image:loc>https://endrit-v.github.io/VidPull/assets/clip.webp</image:loc></image:image></url>
+<url><loc>https://endrit-v.github.io/VidPull/demo.html</loc><video:video><video:thumbnail_loc>https://endrit-v.github.io/VidPull/assets/demo-poster.jpg</video:thumbnail_loc><video:title>VidPull demo – Download, trim and organize videos on Windows</video:title><video:description>Watch a 30-second walkthrough of VidPull. Choose an MP4 preset, trim a clip, browse saved videos and review new channel uploads on Windows.</video:description><video:content_loc>https://endrit-v.github.io/VidPull/assets/demo.mp4</video:content_loc><video:duration>30</video:duration></video:video></url>
+<url><loc>https://endrit-v.github.io/VidPull/download-youtube-videos-windows.html</loc><image:image><image:loc>https://endrit-v.github.io/VidPull/assets/dl42.webp</image:loc></image:image></url>
+<url><loc>https://endrit-v.github.io/VidPull/youtube-to-mp3-windows.html</loc><image:image><image:loc>https://endrit-v.github.io/VidPull/assets/presets.webp</image:loc></image:image></url>
+<url><loc>https://endrit-v.github.io/VidPull/automatic-channel-downloads.html</loc><image:image><image:loc>https://endrit-v.github.io/VidPull/assets/follow.webp</image:loc></image:image></url>
+<url><loc>https://endrit-v.github.io/VidPull/trim-video-make-gif-windows.html</loc><image:image><image:loc>https://endrit-v.github.io/VidPull/assets/clip.webp</image:loc></image:image></url>
+<url><loc>https://endrit-v.github.io/VidPull/organize-downloaded-videos-windows.html</loc><image:image><image:loc>https://endrit-v.github.io/VidPull/assets/cards.webp</image:loc></image:image></url>
+</urlset>

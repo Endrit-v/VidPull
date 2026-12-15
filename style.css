@@ -160,3 +160,4 @@ header{height:66px;gap:12px}nav{gap:15px}nav a:first-child{display:inline}nav a:
 .walk p{margin:14px 0;font-size:15px}
 .walk ul{list-style:none;padding:0;line-height:1.75;color:var(--muted)}
 .walk li b{display:inline-block;width:3em;font-variant-numeric:tabular-nums;color:var(--blue)}
+article p a, footer p a{color:var(--blue)} article p a:hover,footer p a:hover{text-decoration:underline}
