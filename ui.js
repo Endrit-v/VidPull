@@ -6,7 +6,7 @@ tabs.forEach((tab,i)=>tab.addEventListener('click',()=>{
 }));
 const dialog=document.querySelector('dialog'),video=document.querySelector('video');
 if(dialog){
- document.querySelector('#watch').onclick=()=>{dialog.showModal();video.play().catch(()=>{})};
+ document.querySelector('#watch').onclick=e=>{if(e.ctrlKey||e.shiftKey||e.metaKey||!dialog.showModal)return;e.preventDefault();dialog.showModal();video.play().catch(()=>{})};
  document.querySelector('#close').onclick=()=>dialog.close();
  dialog.onclick=e=>{if(e.target===dialog)dialog.close()};
  dialog.onclose=()=>video.pause();

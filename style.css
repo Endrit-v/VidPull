@@ -154,3 +154,9 @@ header{height:66px;gap:12px}nav{gap:15px}nav a:first-child{display:inline}nav a:
 .hero{overflow:clip}
 @media(max-width:900px){.hero{overflow:clip}.showcase:before{inset:-22% -15%}}
 @media(min-width:901px) and (max-width:980px){.actions .btn{font-size:14px;gap:7px}.actions{gap:12px}.tabs button{padding-inline:6px}}
+.walk{margin-top:24px}
+.walk h1{font-size:clamp(30px,4vw,48px)}
+.walk video{display:block;width:100%;height:auto;max-height:68vh;border-radius:14px;background:#050914}
+.walk p{margin:14px 0;font-size:15px}
+.walk ul{list-style:none;padding:0;line-height:1.75;color:var(--muted)}
+.walk li b{display:inline-block;width:3em;font-variant-numeric:tabular-nums;color:var(--blue)}
