@@ -1,7 +1,6 @@
 *{box-sizing:border-box}
 :root{color-scheme:dark;--muted:#b0bbd2;--line:#ffffff1a;--blue:#8ebaff;scroll-behavior:smooth;scroll-padding-top:32px}
 body{margin:0;color:#f6f8ff;background:#070a13;font:16px/1.6 "Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-body:before{content:"";position:absolute;inset:0 0 auto;height:910px;background:radial-gradient(ellipse 52% 50% at 20% 65%,#215edb42,transparent 100%),radial-gradient(ellipse 52% 51% at 83% 63%,#7341dc42,transparent 100%),radial-gradient(ellipse 70% 73% at 50% 35%,#111b36,transparent 100%);mask-image:linear-gradient(black 68%,transparent);z-index:-1;pointer-events:none}
 a,button{color:inherit;text-decoration:none;transition:background .22s,color .22s,box-shadow .22s,filter .22s}
 button{border:none;background:none;cursor:pointer;padding:0;font:inherit}
 svg{flex:none}
@@ -11,39 +10,24 @@ header,footer{max-width:1216px;margin:auto;padding:0 40px;display:flex;align-ite
 header{height:88px;position:relative}
 .brand,.github,nav,.btn,.meta a,.row,.back,footer div,.tabs button{display:inline-flex;align-items:center;gap:10px}
 .brand{font-size:25px;line-height:1;font-weight:720;letter-spacing:-1.1px}
-nav{position:absolute;left:50%;transform:translateX(-50%);gap:40px;color:#c0c9dc;font-size:15px;font-weight:500}
 .github{font-size:15px;line-height:40px;border:1px solid #ffffff24;background:#ffffff07;border-radius:12px;padding:0 15px;gap:9px;font-weight:550}
 .github svg:last-child{width:15px;color:var(--muted)}
 .github:hover,.demo:hover{background:#ffffff16}
 h1,h2,p{margin:0}
-.intro,.end,#features{text-align:center}
-.intro{padding:clamp(40px,4.2vw,72px) 20px 0}
 h1{font-size:clamp(55px,6.1vw,92px);line-height:1.04;font-weight:700;letter-spacing:-.051em}
-h1 span{background:linear-gradient(100deg,#67b8ff 3%,#739fff 34%,#9f97ff 65%,#c9a2ff);background-clip:text;color:transparent}
-.intro p,#caption{font-size:clamp(17px,1.35vw,21px);line-height:1.55;letter-spacing:-.016em;color:#c2cce2}
-.intro p{margin:24px auto 0}
-.actions{display:flex;justify-content:center;gap:14px;margin:32px 0 0}
 .btn{height:56px;padding:0 26px;border-radius:14px;font-weight:600;letter-spacing:-.015em;font-size:17px;gap:12px;justify-content:center}
 .primary{color:white;background:linear-gradient(115deg,#3085fa,#385ff1 60%,#5852ef);box-shadow:inset 0 1px 1px #ffffff56,0 6px 26px #2664ff36}
 .primary:hover{filter:brightness(1.13);box-shadow:inset 0 1px 1px #ffffff50,0 6px 28px #2664ff60}
-.demo{background:#ffffff09;box-shadow:inset 0 0 0 1px #ffffff32}
-.demo svg{width:17px}
-.meta{margin-top:15px;font-size:14px;line-height:22px;color:#a8b4cf}
-.meta span{margin:0 3px}
 .meta a{gap:4px;color:#bdcbee}
 .meta a:hover{text-decoration:underline}
 .meta svg{width:14px;height:14px}
-#features{margin:54px auto 0;max-width:1010px;padding:0 30px}
 .screen{padding:8px;position:relative;border-radius:25px;background:linear-gradient(145deg,#9ac6ff35,#ffffff0a 50%,#b1a3ff2b);border:1px solid #bfd0ff52;box-shadow:0 40px 80px #02041575,0 0 80px #455df224,inset 0 1px 1px #fff4}
 .screen img,article img{width:100%;height:auto;border-radius:17px;vertical-align:middle}
 .screen img{animation:appear .24s ease}
 @keyframes appear{from{opacity:.55}to{opacity:1}}
-.tabs{position:relative;display:flex;gap:6px;justify-content:center;margin:32px 0 17px}
-.tabs button{padding:10px 18px;font-size:16px;color:var(--muted);font-weight:550;border-radius:12px}
 .tabs button[aria-pressed=true]{color:white;background:#202e50}
 .tabs button:hover{color:white}
 .tabs button[aria-pressed=true] svg,.row svg:first-child{color:var(--blue)}
-#caption{margin:auto;min-height:3.1em;max-width:620px}
 #guides,#faq,article{max-width:894px;margin:110px auto 0;padding:0 32px}
 h2{font-size:clamp(30px,3vw,42px);line-height:1.18;letter-spacing:-.045em;margin-bottom:32px}
 .row,summary{min-height:78px;border-top:1px solid var(--line);font-size:clamp(17px,1.45vw,21px);font-weight:550;letter-spacing:-.02em;cursor:pointer;line-height:1.45;padding:19px 0}
@@ -58,7 +42,6 @@ summary:after{content:"+";font-size:25px;font-weight:400}
 details[open] summary:after{content:"−"}
 details p,article p{color:var(--muted);font-size:18px;line-height:1.7;letter-spacing:-.01em}
 details p{padding:0 30px 24px 0}
-.end{margin:90px auto}
 footer{flex-wrap:wrap;border-top:1px solid var(--line);padding-top:38px;padding-bottom:40px}
 footer .brand{font-size:22px}
 footer img{width:28px;height:28px}
@@ -70,7 +53,6 @@ body:has(dialog[open]){overflow:hidden}
 dialog video{display:block;width:100%;max-height:calc(95dvh - 60px);background:#000}
 dialog a{display:inline-block;padding:15px 20px;color:var(--blue);font-size:14px}
 #close{display:grid;place-items:center;position:absolute;right:10px;bottom:8px;border-radius:50%;width:36px;height:36px;background:#ffffff12;z-index:2}
-.guide:before{opacity:.35;mask-image:linear-gradient(black,transparent 65%)}
 article{margin-top:64px}
 .back{color:var(--blue);font-weight:500}
 .back svg{transform:rotate(180deg)}
@@ -82,21 +64,12 @@ li h2:before{content:counter(guide) ". ";color:var(--blue)}
 article h2{margin:38px 0 12px;font-size:28px;letter-spacing:-.035em}
 article b,details b{color:#d8e2f6;font-weight:600}
 .guide footer{margin-top:100px}
-@media(min-width:1700px){body:before{height:1020px}}
 @media(max-width:900px){body:before{height:775px}header{height:76px}nav{gap:25px}.tabs button{padding:10px 14px}.intro{padding-top:46px}.screen{padding:5px;border-radius:20px}.screen img{border-radius:14px}}
 @media(max-width:680px){
 header,footer{padding-left:20px;padding-right:20px}header{height:68px}.brand{font-size:21px;gap:7px}.brand img{width:28px;height:28px}
-nav{position:static;transform:none;gap:18px;font-size:14px}nav a:first-child{display:none}
 .github{padding:0;width:36px;height:36px;justify-content:center;border:0;background:none;font-size:0;gap:0}.github svg:last-child{display:none}.github svg:first-child{width:23px;height:23px}
-body:before{height:675px;background-size:100% 100%}
-.intro{padding:48px 16px 0}h1{font-size:clamp(32px,10.05vw,58px);letter-spacing:-.044em;line-height:1.09}
-.intro p{max-width:430px;margin-top:20px;text-wrap:balance;font-size:16px}.intro br:not(h1 br){display:none}
-.actions{gap:10px;margin-top:26px;flex-direction:column;align-items:center}
 .btn{height:50px;width:min(100%,310px);font-size:16px;border-radius:12px;padding:0 12px}
-.meta{font-size:13px;margin-top:12px}#features{padding:0 12px;margin-top:36px}
 .screen{border-radius:13px;padding:3px}.screen img,article img{border-radius:9px}
-.tabs{gap:2px;margin:20px 0 16px}.tabs button{font-size:clamp(11px,3.2vw,14px);gap:6px;padding:10px 0;flex:1;flex-direction:column}.tabs svg{width:19px;height:19px}
-#caption{font-size:16px;padding:0 12px;text-wrap:balance;min-height:4.7em}
 #guides,#faq,article{margin-top:60px;padding:0 22px}
 h2{margin-bottom:20px}.row{gap:12px}.row svg{width:20px;height:20px}
 details p,article p{font-size:16px}article h2{font-size:24px}article{margin-top:35px}
@@ -105,3 +78,79 @@ footer{gap:16px}footer p{margin:0;font-size:13px}footer div{gap:15px;font-size:1
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
 
 
+body{background:#101116;color:#f5f6fb;--muted:#b8bdca;--blue:#94baff}
+body:before{display:none}
+header,footer,.hero,#features,#downloads,.home #guides,#faq{max-width:1270px;padding-inline:clamp(24px,5vw,68px);margin-inline:auto}
+header{height:80px;gap:38px}
+nav{position:static;transform:none;margin-left:auto;gap:32px}
+.github{border-radius:24px;padding:0 16px;line-height:38px}
+.hero{display:grid;grid-template-columns:1.26fr 1fr;align-items:center;gap:clamp(44px,6vw,90px);padding-top:clamp(60px,6vw,98px);padding-bottom:clamp(80px,8vw,130px)}
+.showcase{position:relative;min-width:0}
+.showcase:before{content:"";position:absolute;inset:-28% -14%;background:radial-gradient(ellipse at 30% 42%,#276cf136,transparent 58%),radial-gradient(ellipse at 72% 54%,#8054ff30,transparent 61%);z-index:-1}
+.screen{background:#171921;box-shadow:0 20px 46px #0005,0 0 0 1px #ffffff12;border:1px solid #ffffff24;border-radius:14px;padding:0;overflow:hidden}
+.screen img{border-radius:0}
+.tabs{gap:4px;margin:20px auto 0}
+.tabs button{font-weight:500;gap:7px;padding:8px 13px;font-size:14px;flex-direction:row;flex:none;border-radius:9px}
+.tabs button svg{width:16px;height:16px}
+.tabs button[aria-pressed=true]{background:#26324b}
+.sr{position:absolute;height:1px;width:1px;overflow:hidden;clip-path:inset(50%)}
+.intro{text-align:left;padding:0 0 32px}
+.intro h1{font-size:clamp(56px,5vw,76px);letter-spacing:-.055em;font-weight:720}
+.intro p,#features>p{font-size:clamp(17px,1.4vw,19px);color:#c3c8d5;letter-spacing:-.012em;line-height:1.6;margin:19px 0 0;text-wrap:pretty;max-width:900px}
+strong{font-weight:550;color:#edf1ff}
+.actions{justify-content:flex-start;align-items:center;gap:24px;margin-top:30px}
+.btn{border-radius:10px;font-size:16px;gap:10px;height:50px;padding:0 21px}
+.primary{box-shadow:inset 0 1px #ffffff45,0 4px 20px #3764fa22}
+.demo{background:none;box-shadow:none;padding:0;color:#e4e9f8;font-size:15px;gap:8px}
+.demo:hover{background:none;color:var(--blue)}
+.demo svg{width:16px;color:var(--blue)}
+.meta{color:#a7adbd;margin-top:14px}
+.meta a,.versions,.refs a,#features>p a{color:var(--blue)}
+.versions{display:inline-flex;align-items:center;gap:7px;margin-top:18px;font-size:15px;font-weight:500}
+.versions svg{width:17px}
+#features,#downloads,.home #guides,#faq{margin-top:0;text-align:left;margin-bottom:90px}
+h2{font-size:clamp(29px,2.55vw,37px);letter-spacing:-.036em;margin-bottom:24px}
+#features>p{max-width:975px;font-size:17px}
+.groups{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:32px}
+.groups>div{background:#17191f;padding:26px 30px 28px;border-radius:15px;border:1px solid #ffffff0f}
+h3{display:flex;align-items:center;gap:12px;margin:0 0 10px;font-size:20px;letter-spacing:-.023em;font-weight:600}
+h3 svg{color:var(--blue);width:22px;height:22px}
+.groups p,small,.refs{color:var(--muted)}
+.row,summary{font-size:18px;font-weight:500;min-height:70px}
+small{display:block;font-weight:400;font-size:15px;margin-top:2px}
+.refs{display:flex;gap:12px 24px;flex-wrap:wrap;font-size:15px;margin-top:12px}
+#downloads .row:last-of-type{border-bottom:1px solid var(--line)}
+@media(max-width:1060px){
+.hero{gap:40px;grid-template-columns:1.14fr 1fr}
+.actions{gap:15px}.btn{font-size:15px}.primary{padding:0 14px}.demo{font-size:14px}
+.tabs button{padding:8px 9px;font-size:13px}
+}
+@media(max-width:900px){
+.hero{display:flex;flex-direction:column-reverse;gap:46px;padding-top:38px;padding-bottom:72px}
+.intro{text-align:center;padding:0;max-width:580px}.intro p{margin:18px auto 0;text-wrap:balance}
+.actions{justify-content:center;gap:24px;margin-top:24px}
+.showcase{width:100%;max-width:660px}
+.showcase:before{inset:-14% -4%}
+header{gap:22px}nav{gap:20px}
+.groups{gap:14px}.groups>div{padding:22px}
+}
+@media(max-width:680px){
+header,footer,.hero,#features,#downloads,.home #guides,#faq{padding-inline:20px}
+header{height:66px;gap:12px}nav{gap:15px}nav a:first-child{display:inline}nav a:nth-child(2),nav a:last-child{display:none}
+.github{padding:0}.hero{padding-top:32px;gap:32px;padding-bottom:58px}.intro h1{font-size:49px}.intro p{font-size:16px;line-height:1.55}.actions{flex-direction:row;gap:15px;flex-wrap:wrap}
+.actions .btn{width:auto;height:45px;font-size:14px;gap:7px}.actions .primary{padding:0 13px}.btn svg{width:16px}
+.versions{margin-top:10px;font-size:14px}.tabs{margin-top:12px}
+.tabs button{flex:1;flex-direction:column;padding:8px 0;gap:6px;font-size:12px}
+.screen{border-radius:9px}.groups{grid-template-columns:1fr;margin-top:22px}
+#features,#downloads,.home #guides,#faq{margin-bottom:60px}
+#features>p,.groups p{font-size:16px}.refs{gap:9px 16px}
+.row,summary{font-size:16px}
+}
+@media(max-width:375px){.actions{flex-direction:column;gap:7px}.meta{margin-top:5px}.actions .demo{height:34px}nav{gap:10px;font-size:13px}.tabs button{font-size:11px}}
+
+.actions,.tabs{display:flex}
+.tabs{justify-content:center}
+.showcase:before{mask-image:radial-gradient(ellipse closest-side,#000 40%,transparent 100%);inset:-36% -22%}
+.hero{overflow:clip}
+@media(max-width:900px){.hero{overflow:clip}.showcase:before{inset:-22% -15%}}
+@media(min-width:901px) and (max-width:980px){.actions .btn{font-size:14px;gap:7px}.actions{gap:12px}.tabs button{padding-inline:6px}}
