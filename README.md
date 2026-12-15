@@ -4,6 +4,10 @@ VidPull is a free yt-dlp GUI for Windows. Download videos, audio and photos from
 
 **[Download for Windows (64-bit)](https://github.com/Endrit-v/VidPull/releases/latest/download/VidPull-Setup.exe)** · [Portable version](https://github.com/Endrit-v/VidPull/releases/latest/download/VidPull-Portable.exe)
 
+![30-second VidPull demo showing a download, clip trimming, the Library and Following](screenshots/vidpull-demo.webp)
+
+[Download the demo in 1080p (MP4, 7 MB)](https://github.com/Endrit-v/VidPull/releases/download/v1.0.0/VidPull-Demo.mp4)
+
 ### How to download a YouTube video on Windows
 
 1. Copy the link to a video you have permission to save.
